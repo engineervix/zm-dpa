@@ -5,7 +5,7 @@
 > Source: <https://www.parliament.gov.zm/node/8853>
 
 [![Continuous Integration](https://github.com/engineervix/zm-dpa/actions/workflows/main.yml/badge.svg)](https://github.com/engineervix/zm-dpa/actions/workflows/main.yml)
-[![python3](https://img.shields.io/badge/python-3.12-brightgreen.svg)](https://python.org/)
+[![python3](https://img.shields.io/badge/python-3.15-brightgreen.svg)](https://python.org/)
 [![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
 [![Conventional Changelog](https://img.shields.io/badge/changelog-conventional-brightgreen.svg)](https://github.com/conventional-changelog)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow.svg)](https://conventionalcommits.org)
@@ -62,27 +62,22 @@ This is the approach I took:
 
 ### First things first
 
-You need to have [Python 3.12](https://www.python.org/) and [Poetry](https://python-poetry.org/) installed on your machine. If, for some reason, you have a different python version, you can use [pyenv](https://github.com/pyenv/pyenv) to install multiple python versions on your machine. Once you have Python 3.12 installed, create a [**virtual environment**](https://realpython.com/python-virtual-environments-a-primer/).
-
-> [!NOTE]  
-> If you have a different Python version and/or you don't have Poetry, try installing the python dependencies via `pip install -r requirements.txt`
+You need to have `git` and [uv](https://docs.astral.sh/uv/getting-started/installation/) installed on your machine. The project requires Python 3.15, which uv downloads for you if you don't already have it.
 
 ### Getting Started
 
-Here, we assume that you have `git` on your machine, and that you have created a Python 3.12 virtual environment.
+Upon cloning this repository (or forking + cloning your fork), navigate to the cloned project directory.
 
-Now, upon cloning this repository (or forking + cloning your fork), navigate to the cloned project directory.
-
-1. In your [**virtual environment**](https://realpython.com/python-virtual-environments-a-primer/), install Python dependencies
+1. Install the Python dependencies
 
    ```bash
-   poetry install
+   uv sync
    ```
 
 2. Run the following in your shell:
 
    ```bash
-   mkdocs serve
+   uv run mkdocs serve
    ```
 
    The documentation will be available at: <http://127.0.0.1:8001/>
