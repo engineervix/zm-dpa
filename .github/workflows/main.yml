@@ -1,5 +1,4 @@
 name: CI
-# For this to work, please ensure that your repository has Pages enabled and configured to build using GitHub Actions
 
 on:
   pull_request:
@@ -7,21 +6,16 @@ on:
 
   push:
     branches: ["main"]
-    tags:
-      - "v*"
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# Allow one concurrent deployment
+# Cancel superseded runs of the same branch or pull request
 concurrency:
-  group: "pages"
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -33,41 +27,15 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v6
-
-      - name: Install poetry
-        run: pipx install poetry
-
-      - name: Set up Python
-        uses: actions/setup-python@v7
+      - name: Install uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          python-version: 3.12
-          cache: "poetry"
+          version: latest-known
+          require-checksums: true
+          enable-cache: true
 
       - name: Install dependencies
-        run: |
-          poetry config virtualenvs.in-project true
-          poetry install
+        run: uv sync --locked
 
-      - name: Build site (_site directory name is used for Jekyll compatiblity)
-        run: |
-          source "$(poetry env info --path)/bin/activate"
-          mkdocs build --config-file ./mkdocs.yml --site-dir ./_site
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
-
-  # deploy:
-  #   needs: build
-  #   if: github.ref == 'refs/heads/main'
-
-  #   # Deploy to the github-pages environment
-  #   environment:
-  #     name: github-pages
-  #     url: ${{ steps.deployment.outputs.page_url }}
-
-  #   runs-on: ubuntu-22.04
-  #   steps:
-  #     - name: Deploy Docs to GitHub Pages
-  #       id: deployment
-  #       uses: actions/deploy-pages@v4
+      - name: Build site
+        run: uv run --no-sync mkdocs build

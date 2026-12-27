@@ -1,18 +1,19 @@
 [build-system]
-build-backend = "poetry.core.masonry.api"
-requires = ["poetry-core"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
 
-[tool.poetry]
-package-mode = false
+[project]
+name = "data-protection-act"
+version = "1.0.0"
 description = "The Data Protection Act, 2021 – powered by Material for MkDocs"
+requires-python = "~=3.15.0"
 readme = "README.md"
+dependencies = [
+  "mkdocs>=1.6.1",
+  "mkdocs-git-revision-date-localized-plugin>=1.8.0",
+  "mkdocs-glightbox>=0.5.3",
+  "mkdocs-material[imaging]>=9.8.3",
+]
 
-[tool.poetry.dependencies]
-# Core
-python = "~=3.12"
-
-# Docs
-mkdocs = "^1.5.3"
-mkdocs-git-revision-date-localized-plugin = "^1.2.1"
-mkdocs-glightbox = "^0.5.0"
-mkdocs-material = {extras = ["imaging"], version = "^9.5.23"}
+[tool.uv]
+package = false
