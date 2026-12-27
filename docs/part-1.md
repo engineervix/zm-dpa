@@ -43,7 +43,7 @@ In this Act, unless the context otherwise requires —
   agreement to the processing of personal data relating to that data
   subject;
 - “**consumer**” has the meaning assigned to the word in the Competition and
-  Consumer Protection Act, 2010(3);
+  Consumer Protection Act, 2010(4);
 - “**data**” means numbers, letters, alphabetic or numeric strings, symbols
   or codes in any form;
 - “**data auditor**” means a person licensed as a data auditor under section 29;
@@ -68,10 +68,10 @@ In this Act, unless the context otherwise requires —
   ribonucleic acid (RNA) analysis, or from the analysis of another
   element enabling equivalent information to be obtained;
 - “**health practitioner**” has the meaning assigned to the word under the
-  Health Professions Act, 2009(3);
+  Health Professions Act, 2009(5);
 - “**Independent Broadcasting Authority**” means the Independent
   Broadcasting Authority established by the Independent Broadcasting
-  Authority Act, 2002(4);
+  Authority Act, 2002(6);
 - “**information system**” means a system for the generation, sending,
   reception, storage, display or other processing of data messages, and
   includes the internet;
@@ -86,8 +86,8 @@ In this Act, unless the context otherwise requires —
     4.  an officer of the Zambia Security Intelligence Service; and
     5.  any other person appointed by the Minister for purposes of this Act;
 
-- “**legally disqualified**” has the meaning assigned to the words in the Mental Health Act, 2019(5);
-- “**legal practitioner**” has the meaning assigned to the words in the Legal Practitioners Act(6);
+- “**legally disqualified**” has the meaning assigned to the words in the Mental Health Act, 2019(7);
+- “**legal practitioner**” has the meaning assigned to the words in the Legal Practitioners Act(8);
 - “**meta data**” means data that describes other data; “personal data” means data which relates to an individual who can be directly or indirectly identified from that data which includes a name, an identification number, location data, an online identifier, or one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person;
 - “**processing**” means an operation or a set of operations which is or are performed on personal data, whether or not by automatic means, including the collection, recording or holding of the data or the carrying out of any operation or set of operations on data, including —
 
@@ -98,7 +98,7 @@ In this Act, unless the context otherwise requires —
 
 - “**profiling**” means any form of automated processing of personal data consisting of the use of personal data to evaluate certain personal aspects relating to a natural person, including analysis or prediction of the data subject’s aspects concerning that natural person’s performance at work, economic situation, health, personal preferences, interests, reliability, behaviour, location or movements;
 - “**pseudonymisation**” means the processing of personal data in such a manner that the personal data can no longer be attributed to a specific data subject without the use of additional information, where that additional information is kept separately and is subject to technical and organisational measures to ensure that the personal data is not attributed to an identified or identifiable natural person;
-- “**public body**” has the meaning assigned to the words in the Public Finance Management Act, 2018(7);
+- “**public body**” has the meaning assigned to the words in the Public Finance Management Act, 2018(9);
 - “**recipient**” means a person to whom data is disclosed, including an employee or agent of a data controller, a data processor or an employee or agent of a data processor in the course of processing the data for the data controller, but does not include a person to whom disclosure is or may be made as a result of, or with a view to, a particular inquiry by or on behalf of that person made in the exercise of any power conferred by law;
 - “**Register**” means the Register kept and maintained under section 80;
 - “**sensitive personal data**” means personal data which by its nature may be used to suppress the data subject’s fundamental rights and freedoms and includes
@@ -127,10 +127,12 @@ certified hindrance or impairment; and
 1.  Act No. 15 of 2009
 2.  Cap. 1
 3.  Act No. 24 of 2010
-4.  Act No. 17 of 2002
-5.  Act No. 6 of 2019
-6.  Cap. 30
-7.  Act No. 1 of 2018
+4.  Act No. 24 of 2010
+5.  Act No. 24 of 2009
+6.  Act No. 17 of 2002
+7.  Act No. 6 of 2019
+8.  Cap. 30
+9.  Act No. 1 of 2018
 
 ## 3. Application
 
